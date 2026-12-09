@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "kind": "cli",
+  "setup": [],
+  "verify": ["python3", "-I", "tests/test_loadwire.py"],
+  "demo": ["python3", "-I", "demo/demo.py"]
+}
